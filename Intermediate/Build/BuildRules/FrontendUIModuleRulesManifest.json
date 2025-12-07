@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"F:\\UEProjects\\FrontendUI\\Source\\FrontendUI\\FrontendUI.Build.cs",
+		"F:\\UEProjects\\FrontendUI\\Source\\FrontendUI.Target.cs",
+		"F:\\UEProjects\\FrontendUI\\Source\\FrontendUIEditor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}

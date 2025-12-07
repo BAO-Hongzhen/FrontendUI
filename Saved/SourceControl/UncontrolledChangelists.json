@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"F:/UEProjects/FrontendUI/Content/Maps/FrontendTestMap.umap",
+				"F:/UEProjects/FrontendUI/Content/UI/BP_FrontendController.uasset",
+				"F:/UEProjects/FrontendUI/Content/UI/BP_FrontendGameMode.uasset"
+			]
+		}
+	]
+}
